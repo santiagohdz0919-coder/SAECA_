@@ -1,0 +1,6 @@
+{
+  "name": "SAECA - Clasificación Automatizada",
+  "description": "Sistema Automatizado de Empaque, Clasificación y Almacenamiento para la logística de última milla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
